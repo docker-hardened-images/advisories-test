@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-xf4q-rk6s-3dfj-w2nl",
-  "modified": "2026-11-25T02:12:18Z",
+  "modified": "2026-11-30T19:43:18Z",
   "published": "2026-11-10T22:10:05Z",
   "upstream": [
     "CVE-2026-78667"
@@ -765,6 +765,22 @@
     },
     {
       "type": "ADVISORY",
+      "url": "https://errata.almalinux.org/9/ALSA-2026-100640.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://access.redhat.com/errata/RHSA-2026:100640"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://errata.almalinux.org/9/ALSA-2026-102292.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://access.redhat.com/errata/RHSA-2026:102292"
+    },
+    {
+      "type": "ADVISORY",
       "url": "https://errata.almalinux.org/9/ALSA-2026-102296.html"
     },
     {
@@ -1222,6 +1238,14 @@
     {
       "type": "ADVISORY",
       "url": "https://linux.oracle.com/errata/ELSA-2026-98597.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://linux.oracle.com/cve/ELSA-2026-98601.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://linux.oracle.com/errata/ELSA-2026-98601.html"
     },
     {
       "type": "ADVISORY",
