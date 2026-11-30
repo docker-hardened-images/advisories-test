@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-dwpp-6ob5-iqrw-dl5b",
-  "modified": "2026-11-25T02:23:03Z",
+  "modified": "2026-11-30T20:41:43Z",
   "published": "2026-11-10T22:09:52Z",
   "upstream": [
     "CVE-2026-97031"
@@ -765,6 +765,22 @@
     },
     {
       "type": "ADVISORY",
+      "url": "https://errata.almalinux.org/9/ALSA-2026-100640.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://access.redhat.com/errata/RHSA-2026:100640"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://errata.almalinux.org/9/ALSA-2026-102292.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://access.redhat.com/errata/RHSA-2026:102292"
+    },
+    {
+      "type": "ADVISORY",
       "url": "https://errata.almalinux.org/9/ALSA-2026-102296.html"
     },
     {
@@ -1113,6 +1129,14 @@
     },
     {
       "type": "ADVISORY",
+      "url": "https://linux.oracle.com/cve/ELSA-2026-98579.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://linux.oracle.com/errata/ELSA-2026-98579.html"
+    },
+    {
+      "type": "ADVISORY",
       "url": "https://linux.oracle.com/cve/ELSA-2026-98593.html"
     },
     {
@@ -1126,6 +1150,14 @@
     {
       "type": "ADVISORY",
       "url": "https://linux.oracle.com/errata/ELSA-2026-98597.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://linux.oracle.com/cve/ELSA-2026-98601.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://linux.oracle.com/errata/ELSA-2026-98601.html"
     },
     {
       "type": "ADVISORY",
