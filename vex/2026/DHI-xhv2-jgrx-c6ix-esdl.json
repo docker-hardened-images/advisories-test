@@ -4,8 +4,8 @@
   "author": "Docker Hardened Images <dhi@docker.com>",
   "role": "Document Creator",
   "timestamp": "2026-11-10T22:09:25Z",
-  "last_updated": "2026-11-25T02:12:18Z",
-  "version": 4,
+  "last_updated": "2026-12-02T00:44:05Z",
+  "version": 5,
   "statements": [
     {
       "vulnerability": {
@@ -104,6 +104,9 @@
         },
         {
           "@id": "pkg:apk/dhi/tailscale-dev@1.106.1-r0?distro=dhi-3.23"
+        },
+        {
+          "@id": "pkg:apk/dhi/tailscale-dev@1.106.3-r0?distro=dhi-3.23"
         },
         {
           "@id": "pkg:apk/dhi/tailscale-dev@1.98.1-r0?distro=dhi-3.23"
@@ -237,6 +240,9 @@
           "@id": "pkg:apk/dhi/tailscale-fips-dev@1.106.1-r0?distro=dhi-3.23"
         },
         {
+          "@id": "pkg:apk/dhi/tailscale-fips-dev@1.106.3-r0?distro=dhi-3.23"
+        },
+        {
           "@id": "pkg:apk/dhi/tailscale-fips-dev@1.98.1-r0?distro=dhi-3.23"
         },
         {
@@ -366,6 +372,9 @@
         },
         {
           "@id": "pkg:apk/dhi/tailscale-fips@1.106.1-r0?distro=dhi-3.23"
+        },
+        {
+          "@id": "pkg:apk/dhi/tailscale-fips@1.106.3-r0?distro=dhi-3.23"
         },
         {
           "@id": "pkg:apk/dhi/tailscale-fips@1.98.1-r0?distro=dhi-3.23"
@@ -499,6 +508,9 @@
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-dev@1.106.1-r0?distro=dhi-3.23"
         },
         {
+          "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-dev@1.106.3-r0?distro=dhi-3.23"
+        },
+        {
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-dev@1.98.1-r0?distro=dhi-3.23"
         },
         {
@@ -628,6 +640,9 @@
         },
         {
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-fips-dev@1.106.1-r0?distro=dhi-3.23"
+        },
+        {
+          "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-fips-dev@1.106.3-r0?distro=dhi-3.23"
         },
         {
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-fips-dev@1.98.1-r0?distro=dhi-3.23"
@@ -761,6 +776,9 @@
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-fips@1.106.1-r0?distro=dhi-3.23"
         },
         {
+          "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-fips@1.106.3-r0?distro=dhi-3.23"
+        },
+        {
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver-fips@1.98.2-r2?distro=dhi-3.23"
         },
         {
@@ -883,6 +901,9 @@
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver@1.106.1-r0?distro=dhi-3.23"
         },
         {
+          "@id": "pkg:apk/dhi/tailscale-k8s-nameserver@1.106.3-r0?distro=dhi-3.23"
+        },
+        {
           "@id": "pkg:apk/dhi/tailscale-k8s-nameserver@1.98.2-r2?distro=dhi-3.23"
         },
         {
@@ -1003,6 +1024,9 @@
         },
         {
           "@id": "pkg:apk/dhi/tailscale-k8s-operator-dev@1.106.1-r0?distro=dhi-3.23"
+        },
+        {
+          "@id": "pkg:apk/dhi/tailscale-k8s-operator-dev@1.106.3-r0?distro=dhi-3.23"
         },
         {
           "@id": "pkg:apk/dhi/tailscale-k8s-operator-dev@1.98.1-r0?distro=dhi-3.23"
@@ -1136,6 +1160,9 @@
           "@id": "pkg:apk/dhi/tailscale-k8s-operator-fips-dev@1.106.1-r0?distro=dhi-3.23"
         },
         {
+          "@id": "pkg:apk/dhi/tailscale-k8s-operator-fips-dev@1.106.3-r0?distro=dhi-3.23"
+        },
+        {
           "@id": "pkg:apk/dhi/tailscale-k8s-operator-fips-dev@1.98.1-r0?distro=dhi-3.23"
         },
         {
@@ -1265,6 +1292,9 @@
         },
         {
           "@id": "pkg:apk/dhi/tailscale-k8s-operator-fips@1.106.1-r0?distro=dhi-3.23"
+        },
+        {
+          "@id": "pkg:apk/dhi/tailscale-k8s-operator-fips@1.106.3-r0?distro=dhi-3.23"
         },
         {
           "@id": "pkg:apk/dhi/tailscale-k8s-operator-fips@1.98.1-r0?distro=dhi-3.23"
@@ -1398,6 +1428,9 @@
           "@id": "pkg:apk/dhi/tailscale-k8s-operator@1.106.1-r0?distro=dhi-3.23"
         },
         {
+          "@id": "pkg:apk/dhi/tailscale-k8s-operator@1.106.3-r0?distro=dhi-3.23"
+        },
+        {
           "@id": "pkg:apk/dhi/tailscale-k8s-operator@1.98.1-r0?distro=dhi-3.23"
         },
         {
@@ -1527,6 +1560,9 @@
         },
         {
           "@id": "pkg:apk/dhi/tailscale@1.106.1-r0?distro=dhi-3.23"
+        },
+        {
+          "@id": "pkg:apk/dhi/tailscale@1.106.3-r0?distro=dhi-3.23"
         },
         {
           "@id": "pkg:apk/dhi/tailscale@1.98.1-r0?distro=dhi-3.23"
