@@ -1,13 +1,13 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-pode-rcen-dmm4-5dlb",
-  "modified": "2026-12-11T03:44:26Z",
+  "modified": "2026-12-11T07:25:04Z",
   "published": "2026-12-11T03:44:26Z",
   "upstream": [
     "CVE-2026-97044"
   ],
-  "summary": "- golang-golang-x-text 0.44.0-1",
-  "details": "- golang-golang-x-text 0.44.0-1\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\nhttps://github.com/golang/go/issues/82374\nhttps://github.com/golang/text/commit/367ce9e9df3a5c6a35d013826e306c82da64bd6a (v0.44)",
+  "summary": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive…",
+  "details": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
   "affected": [
     {
       "package": {
@@ -800,6 +800,10 @@
     {
       "type": "ADVISORY",
       "url": "https://scout.docker.com/v/DHI-pode-rcen-dmm4-5dlb"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044"
     },
     {
       "type": "ADVISORY",
