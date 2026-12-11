@@ -1,13 +1,13 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-jxio-2gp7-xy47-wugl",
-  "modified": "2026-12-11T03:45:37Z",
+  "modified": "2026-12-11T08:06:50Z",
   "published": "2026-12-11T03:45:37Z",
   "upstream": [
     "CVE-2026-97053"
   ],
-  "summary": "- golang-1.27 1.27.5-1",
-  "details": "- golang-1.27 1.27.5-1\n- golang-1.26 1.26.12-1\n- golang-1.24 <removed>\n- golang-1.19 <removed>\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\nhttps://github.com/golang/go/issues/83349\nhttps://github.com/golang/go/commit/aa590a2a20d94163128df8fcf68e9a58c9435ec0 (go1.27.5)\nhttps://github.com/golang/go/commit/39b50052f33205181f0882d66d34bdfca51b6345 (go1.26.12)",
+  "summary": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If…",
+  "details": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
   "affected": [
     {
       "package": {
@@ -800,6 +800,10 @@
     {
       "type": "ADVISORY",
       "url": "https://scout.docker.com/v/DHI-jxio-2gp7-xy47-wugl"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97053"
     },
     {
       "type": "ADVISORY",

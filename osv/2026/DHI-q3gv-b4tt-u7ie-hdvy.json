@@ -1,13 +1,13 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-q3gv-b4tt-u7ie-hdvy",
-  "modified": "2026-12-11T03:45:09Z",
+  "modified": "2026-12-11T08:06:50Z",
   "published": "2026-12-11T03:45:09Z",
   "upstream": [
     "CVE-2026-97050"
   ],
-  "summary": "- golang-1.27 1.27.5-1",
-  "details": "- golang-1.27 1.27.5-1\n- golang-1.26 <undetermined>\n- golang-1.24 <undetermined>\n- golang-1.19 <undetermined>\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\nhttps://github.com/golang/go/issues/83251\nhttps://github.com/golang/go/commit/5c615f1922a321cef800f18b7088e2a08a9aff49 (go1.27.5)\nTODO: Only fixed in 1.27.y, needs check if affects older branches",
+  "summary": "When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in…",
+  "details": "When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.",
   "affected": [
     {
       "package": {
@@ -800,6 +800,10 @@
     {
       "type": "ADVISORY",
       "url": "https://scout.docker.com/v/DHI-q3gv-b4tt-u7ie-hdvy"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97050"
     },
     {
       "type": "ADVISORY",
