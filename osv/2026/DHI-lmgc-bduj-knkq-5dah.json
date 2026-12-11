@@ -1,13 +1,13 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-lmgc-bduj-knkq-5dah",
-  "modified": "2026-12-11T03:44:26Z",
+  "modified": "2026-12-11T07:50:28Z",
   "published": "2026-12-11T03:44:26Z",
   "upstream": [
     "CVE-2026-97047"
   ],
-  "summary": "- golang-golang-x-net <unfixed> (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157034)",
-  "details": "- golang-golang-x-net <unfixed> (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157034)\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\nhttps://github.com/golang/go/issues/82948\nhttps://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d (v0.64.0)",
+  "summary": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to…",
+  "details": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
   "affected": [
     {
       "package": {
@@ -800,6 +800,10 @@
     {
       "type": "ADVISORY",
       "url": "https://scout.docker.com/v/DHI-lmgc-bduj-knkq-5dah"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97047"
     },
     {
       "type": "ADVISORY",

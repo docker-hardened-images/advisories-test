@@ -1,13 +1,13 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-ysnj-4wdn-cqh4-q43j",
-  "modified": "2026-12-11T03:44:48Z",
+  "modified": "2026-12-11T07:50:28Z",
   "published": "2026-12-11T03:44:48Z",
   "upstream": [
     "CVE-2026-97048"
   ],
-  "summary": "- golang-1.27 1.27.5-1",
-  "details": "- golang-1.27 1.27.5-1\n- golang-1.26 1.26.12-1\n- golang-1.24 <removed>\n- golang-1.19 <removed>\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\nhttps://github.com/golang/go/issues/83243\nhttps://github.com/golang/go/commit/8a8c5db08aea46e60bfbd60f1be195b6e3e80a0f (go1.27.5)\nhttps://github.com/golang/go/commit/96d7537b575de662cd974b231fa0d9ce7cc1b873 (go1.26.12)",
+  "summary": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by…",
+  "details": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
   "affected": [
     {
       "package": {
@@ -800,6 +800,10 @@
     {
       "type": "ADVISORY",
       "url": "https://scout.docker.com/v/DHI-ysnj-4wdn-cqh4-q43j"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97048"
     },
     {
       "type": "ADVISORY",
