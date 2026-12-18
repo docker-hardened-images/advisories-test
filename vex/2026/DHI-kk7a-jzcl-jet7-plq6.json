@@ -4,8 +4,8 @@
   "author": "Docker Hardened Images <dhi@docker.com>",
   "role": "Document Creator",
   "timestamp": "2026-11-13T19:46:57Z",
-  "last_updated": "2026-12-16T22:35:54Z",
-  "version": 15,
+  "last_updated": "2026-12-18T17:33:04Z",
+  "version": 16,
   "statements": [
     {
       "vulnerability": {
