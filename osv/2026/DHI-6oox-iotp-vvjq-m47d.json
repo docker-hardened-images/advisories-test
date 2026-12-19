@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "DHI-6oox-iotp-vvjq-m47d",
-  "modified": "2026-12-16T22:49:07Z",
+  "modified": "2026-12-19T09:58:46Z",
   "published": "2026-11-10T22:09:09Z",
   "upstream": [
     "CVE-2026-78661"
@@ -71,6 +71,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -142,6 +143,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -213,6 +215,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -284,6 +287,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -355,6 +359,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.2-r2",
         "1.98.3-r0",
         "1.98.3-r1",
@@ -423,6 +428,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -494,6 +500,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.2-r2",
         "1.98.3-r0",
         "1.98.3-r1",
@@ -562,6 +569,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -633,6 +641,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -704,6 +713,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -775,6 +785,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -846,6 +857,7 @@
         "1.106.5-r1",
         "1.106.6-r0",
         "1.106.7-r0",
+        "1.106.7-r1",
         "1.98.1-r0",
         "1.98.2-r0",
         "1.98.2-r1",
@@ -929,6 +941,46 @@
     },
     {
       "type": "ADVISORY",
+      "url": "https://alas.aws.amazon.com/AL2/ALAS-2026-4204.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89090"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-81872"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-81871"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-81870"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78662"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56855"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-129935"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-129934"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119566"
+    },
+    {
+      "type": "ADVISORY",
       "url": "https://alas.aws.amazon.com/AL2023/ALAS-2026-3391.html"
     },
     {
@@ -985,11 +1037,15 @@
     },
     {
       "type": "ADVISORY",
-      "url": "https://alas.aws.amazon.com/AL2023/ALAS-2026-3594.html"
+      "url": "https://alas.aws.amazon.com/AL2023/ALAS-2026-3586.html"
     },
     {
       "type": "ADVISORY",
       "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://alas.aws.amazon.com/AL2023/ALAS-2026-3594.html"
     },
     {
       "type": "ADVISORY",
